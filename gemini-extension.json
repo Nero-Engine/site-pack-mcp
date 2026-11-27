@@ -1,0 +1,12 @@
+{
+  "name": "site-pack",
+  "version": "1.1.0",
+  "description": "Permitted development, building regs, party wall dates, CDM and materials for UK builders' AI",
+  "mcpServers": {
+    "site-pack": {
+      "httpUrl": "https://site-pack.nerolabs.workers.dev/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
