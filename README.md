@@ -1,5 +1,7 @@
 # Site Pack
 
+[![Site Pack MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/site-pack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/site-pack)
+
 Free tools a UK builder's AI assistant uses on the job: permitted development and Building Regulations checks, Party Wall Act notice dates, CDM 2015 duties and F10, brick, block, concrete and plasterboard quantities, and structural emergency triage.
 
 **Endpoint:** `https://site-pack.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)
