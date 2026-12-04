@@ -1,7 +1,7 @@
 {
   "name": "site-pack",
-  "version": "1.2.0",
-  "description": "Live Article 4, listed building, flood zone and waste carrier checks, plus permitted development",
+  "version": "1.3.0",
+  "description": "Live Article 4, listed building, flood and waste carrier checks, CDM and a compliance calendar",
   "mcpServers": {
     "site-pack": {
       "httpUrl": "https://site-pack.nerolabs.workers.dev/mcp",
